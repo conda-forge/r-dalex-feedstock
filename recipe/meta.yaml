@@ -3,7 +3,7 @@
 
 package:
   name: r-dalex
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c14e04f80a7f84a30e109d0284b6e0b024de667a03e953cb18c98630c3205856
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
